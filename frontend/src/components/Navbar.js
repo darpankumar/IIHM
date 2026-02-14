@@ -13,7 +13,7 @@ const Navbar = () => {
         <div className="flex justify-between items-center h-20">
           <Link to="/" className="flex items-center space-x-3">
             <div className="w-12 h-12 bg-gradient-to-br from-amber-700 to-amber-500 rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-xl">IM</span>
+              <span className="text-white font-bold text-xl">IIHM</span>
             </div>
             <div>
               <h1 className="text-2xl font-bold text-gray-900">IIHM By Manan</h1>
@@ -49,7 +49,7 @@ const Navbar = () => {
             >
               Gallery
             </Link>
-            <Link
+            {/* <Link
               to="/certificates"
               className={`text-sm font-medium transition-colors ${
                 isActive('/certificates') ? 'text-amber-700' : 'text-gray-700 hover:text-amber-700'
@@ -57,7 +57,7 @@ const Navbar = () => {
               data-testid="nav-certificates"
             >
               Certificates
-            </Link>
+            </Link> */}
             <Link
               to="/contact"
               className={`text-sm font-medium transition-colors ${
@@ -67,13 +67,13 @@ const Navbar = () => {
             >
               Contact
             </Link>
-            <Link
+            {/* <Link
               to="/booking"
               className="btn-primary text-sm"
               data-testid="nav-booking"
             >
               Book Now
-            </Link>
+            </Link> */}
           </div>
         </div>
       </div>

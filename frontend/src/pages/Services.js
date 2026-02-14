@@ -19,6 +19,7 @@ const Services = () => {
   const fetchServices = async () => {
     try {
       const response = await getServices();
+      console.log('asdas', response);
       setServices(response.data);
     } catch (error) {
       toast.error('Failed to load services');
@@ -144,9 +145,9 @@ const Services = () => {
           <p className="text-lg text-gray-600 mb-8">
             Schedule your appointment today and experience premium beauty services
           </p>
-          <Link to="/booking" className="btn-primary" data-testid="cta-booking-btn">
+          {/* <Link to="/booking" className="btn-primary" data-testid="cta-booking-btn">
             Book Appointment
-          </Link>
+          </Link> */}
         </div>
       </div>
 

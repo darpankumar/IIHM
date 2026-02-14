@@ -99,7 +99,7 @@
     "hero": {
       "type": "Immersive Full Screen",
       "structure": "Full viewport height (h-screen). Background image is the salon interior. Gradient overlay from bottom. Text aligned bottom-left. Large serif heading.",
-      "image_url": "https://images.jdmagicbox.com/v2/comp/ambala/a3/9999px171.x171.250524115707.q7a3/catalogue/iihm-by-manan-old-town-ambala-salons-3bor5lccgu.jpg"
+      "image_url": "https://collection.cloudinary.com/drnjbdxae/290221287590367923be80e6c2013eb6"
     },
     "services": {
       "type": "Bento Grid",
@@ -111,23 +111,23 @@
     }
   },
   "image_assets": {
-    "hero_interior": "https://images.jdmagicbox.com/v2/comp/ambala/a3/9999px171.x171.250524115707.q7a3/catalogue/iihm-by-manan-old-town-ambala-salons-3bor5lccgu.jpg",
+    "hero_interior": "https://res.cloudinary.com/drnjbdxae/image/upload/v1769858278/salon_tc4tks.avif",
     "hair_services": [
-      "https://images.unsplash.com/photo-1763048208932-cbe149724374?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoYWlyJTIwc3R5bGluZyUyMHNhbG9uJTIwc2VydmljZXxlbnwwfHx8fDE3Njk4NDk3Mjh8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1761839256791-6a93f89fb8b0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoYWlyJTIwc3R5bGluZyUyMHNhbG9uJTIwc2VydmljZXxlbnwwfHx8fDE3Njk4NDk3Mjh8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1761931403671-d020a14928d9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBoYWlyJTIwc3R5bGluZyUyMHNhbG9uJTIwc2VydmljZXxlbnwwfHx8fDE3Njk4NDk3Mjh8MA&ixlib=rb-4.1.0&q=85"
+      "https://res.cloudinary.com/drnjbdxae/image/upload/v1769859809/IMG_4204_olxssn.png",
+      "https://res.cloudinary.com/drnjbdxae/image/upload/v1769859802/IMG_4205_jnazh9.png",
+      "https://res.cloudinary.com/drnjbdxae/image/upload/v1769859802/IMG_4203_puukyh.png"
     ],
     "bridal_makeup": [
-      "https://images.unsplash.com/photo-1762201698238-bf412e297016?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxicmlkYWwlMjBtYWtldXAlMjBpbmRpYW4lMjB3ZWRkaW5nJTIwZWxlZ2FudHxlbnwwfHx8fDE3Njk4NDk3MzJ8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1762201745379-7096293d8784?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwyfHxicmlkYWwlMjBtYWtldXAlMjBpbmRpYW4lMjB3ZWRkaW5nJTIwZWxlZ2FudHxlbnwwfHx8fDE3Njk4NDk3MzJ8MA&ixlib=rb-4.1.0&q=85"
+      "https://res.cloudinary.com/drnjbdxae/image/upload/v1769859802/IMG_4203_puukyh.png",
+      "https://res.cloudinary.com/drnjbdxae/image/upload/v1769859802/IMG_4203_puukyh.png"
     ],
     "academy": [
-      "https://images.unsplash.com/photo-1659355751209-2e6c7c8091fe?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwyfHxoYWlyZHJlc3NlciUyMHRyYWluaW5nJTIwc3R1ZGVudHxlbnwwfHx8fDE3Njk4NDk3NTl8MA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1599387737838-660b75526801?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHw0fHxoYWlyZHJlc3NlciUyMHRyYWluaW5nJTIwc3R1ZGVudHxlbnwwfHx8fDE3Njk4NDk3NTl8MA&ixlib=rb-4.1.0&q=85"
+      "https://res.cloudinary.com/drnjbdxae/image/upload/v1769859802/IMG_4203_puukyh.png",
+      "https://res.cloudinary.com/drnjbdxae/image/upload/v1769859802/IMG_4203_puukyh.png"
     ],
     "salon_ambiance": [
-      "https://images.unsplash.com/photo-1758448755778-90ebf4d0f1e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBzYWxvbiUyMGludGVyaW9yJTIwbW9kZXJuJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzY5ODQ5NzIzfDA&ixlib=rb-4.1.0&q=85",
-      "https://images.unsplash.com/photo-1598890695395-eddf37a60fd8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBzYWxvbiUyMGludGVyaW9yJTIwbW9kZXJuJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzY5ODQ5NzIzfDA&ixlib=rb-4.1.0&q=85"
+      "https://res.cloudinary.com/drnjbdxae/image/upload/v1769859802/IMG_4203_puukyh.png",
+      "https://res.cloudinary.com/drnjbdxae/image/upload/v1769859802/IMG_4203_puukyh.png"
     ]
   },
   "instructions_to_main_agent": {

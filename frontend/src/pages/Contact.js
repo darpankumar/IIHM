@@ -114,7 +114,11 @@ const Contact = () => {
               </div>
 
               {/* Google Maps Embed */}
-              <div className="mt-8 rounded-2xl overflow-hidden shadow-lg" data-testid="contact-map">
+              
+            </div>
+
+            {/* Contact Form */}
+            <div className="mt-8 rounded-2xl overflow-hidden shadow-lg" data-testid="contact-map">
                 <iframe
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3450.1234567890123!2d76.7734567!3d30.3784567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDIyJzQyLjQiTiA3NsKwNDYnMjQuNCJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
                   width="100%"
@@ -126,10 +130,7 @@ const Contact = () => {
                   title="IIHM By Manan Location"
                 ></iframe>
               </div>
-            </div>
-
-            {/* Contact Form */}
-            <div>
+            {/* <div>
               <div className="bg-white rounded-2xl shadow-xl p-8">
                 <h2 className="text-3xl font-bold text-gray-900 mb-8">Send Us a Message</h2>
                 <form onSubmit={handleSubmit} className="space-y-6" data-testid="contact-form">
@@ -200,7 +201,7 @@ const Contact = () => {
                   </Button>
                 </form>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

@@ -44,7 +44,7 @@ const Home = () => {
       <div 
         className="hero-section fade-in"
         style={{
-          backgroundImage: `url('https://images.jdmagicbox.com/v2/comp/ambala/a3/9999px171.x171.250524115707.q7a3/catalogue/iihm-by-manan-old-town-ambala-salons-3bor5lccgu.jpg')`
+          backgroundImage: `url('https://res.cloudinary.com/drnjbdxae/image/upload/v1769858278/salon_tc4tks.avif')`
         }}
         data-testid="hero-section"
       >
@@ -61,9 +61,9 @@ const Home = () => {
             at one of Ambala City's most trusted salons.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/booking" className="btn-primary" data-testid="hero-book-btn">
+            {/* <Link to="/booking" className="btn-primary" data-testid="hero-book-btn">
               Book Appointment
-            </Link>
+            </Link> */}
             <a 
               href="https://wa.me/917206975263?text=Hi!%20I%20would%20like%20to%20know%20more%20about%20your%20services."
               target="_blank"
@@ -122,9 +122,23 @@ const Home = () => {
           <p className="text-xl mb-10 text-gray-100">
             Book your appointment today and experience the best in beauty and grooming
           </p>
-          <Link to="/booking" className="btn-secondary inline-block" data-testid="cta-book-btn">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            {/* <Link to="/booking" className="btn-primary" data-testid="hero-book-btn">
+              Book Appointment
+            </Link> */}
+            <a 
+              href="https://wa.me/917206975263?text=Hi!%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary"
+              data-testid="hero-whatsapp-btn"
+            >
+              Book Your Appointment
+            </a>
+          </div>
+          {/* <Link to="/booking" className="btn-secondary inline-block" data-testid="cta-book-btn">
             Book Your Appointment
-          </Link>
+          </Link> */}
         </div>
       </div>
 
